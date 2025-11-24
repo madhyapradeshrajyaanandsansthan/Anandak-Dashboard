@@ -5,8 +5,8 @@ import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 
 export const metadata: Metadata = {
-  title: 'Anandak Assessment',
-  description: 'Discover your strengths through our situational assessment.',
+  title: 'Anandak Dashboard',
+  description: 'The portal to access the data for all Anandaks.',
 };
 
 export default function RootLayout({
